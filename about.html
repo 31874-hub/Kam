@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ประวัติส่วนตัว | รัมภา สุขรุ่งเรือง</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy: { DEFAULT: '#0f2a5c', light: '#1e40af', soft: '#eff4ff' } },
+      fontFamily: { sans: ['Prompt', 'Noto Sans Thai', 'sans-serif'] }
+    } } }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-slate-700 bg-white">
+
+  <!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-navy text-lg">Rumpha<span class="text-sky-500">.</span>Portfolio</a>
+      <nav class="hidden md:flex items-center gap-7 text-sm">
+        <a href="index.html" class="text-slate-600 hover:text-navy py-1">หน้าแรก</a>
+        <a href="about.html" class="text-navy font-semibold border-b-2 border-navy py-1">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="text-slate-600 hover:text-navy py-1">ผลงาน</a>
+        <a href="activities.html" class="text-slate-600 hover:text-navy py-1">กิจกรรม &amp; เกียรติบัตร</a>
+        <a href="contact.html" class="text-slate-600 hover:text-navy py-1">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 text-navy" aria-label="เปิดเมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 flex-col gap-3 text-sm">
+      <a href="index.html" class="text-slate-600">หน้าแรก</a>
+      <a href="about.html" class="text-navy font-semibold">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="text-slate-600">ผลงาน</a>
+      <a href="activities.html" class="text-slate-600">กิจกรรม &amp; เกียรติบัตร</a>
+      <a href="contact.html" class="text-slate-600">ติดต่อ</a>
+    </div>
+  </header>
+
+  <!-- ===== Page Title ===== -->
+  <section class="bg-navy-soft">
+    <div class="max-w-6xl mx-auto px-4 py-12 text-center">
+      <h1 class="text-3xl md:text-4xl font-bold text-navy">ประวัติส่วนตัว</h1>
+      <p class="text-slate-500 mt-2">About Me</p>
+    </div>
+  </section>
+
+  <!-- ===== Profile + Education ===== -->
+  <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-5 gap-10 items-start">
+    <div class="md:col-span-2">
+      <!-- [IMG-05] เปลี่ยนเป็นรูปถ่ายของคุณ หรือรูปบรรยากาศการเรียน: images/about.jpg -->
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80"
+           alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-2xl shadow-lg">
+    </div>
+    <div class="md:col-span-3">
+      <h2 class="text-2xl font-bold text-navy">รัมภา สุขรุ่งเรือง</h2>
+      <p class="text-slate-500 mb-6">นักเรียนชั้นมัธยมศึกษาปีที่ 6 · แผนการเรียนวิทย์-คณิต</p>
+
+      <dl class="grid sm:grid-cols-2 gap-4 text-sm mb-8">
+        <div class="bg-navy-soft rounded-xl p-4"><dt class="text-slate-500">ชื่อ-นามสกุล</dt><dd class="font-semibold text-navy">รัมภา สุขรุ่งเรือง</dd></div>
+        <div class="bg-navy-soft rounded-xl p-4"><dt class="text-slate-500">สถานศึกษา</dt><dd class="font-semibold text-navy">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</dd></div>
+        <div class="bg-navy-soft rounded-xl p-4"><dt class="text-slate-500">แผนการเรียน</dt><dd class="font-semibold text-navy">วิทยาศาสตร์-คณิตศาสตร์</dd></div>
+        <div class="bg-navy-soft rounded-xl p-4"><dt class="text-slate-500">เกรดเฉลี่ยสะสม (GPAX)</dt><dd class="font-semibold text-navy text-xl">3.85</dd></div>
+        <!-- ตัวเลข GPAX ข้างบนเป็นตัวอย่าง กรุณาแก้เป็นเกรดจริงของคุณ -->
+      </dl>
+
+      <h3 class="font-semibold text-navy text-lg mb-3">ประวัติการศึกษา</h3>
+      <ol class="border-l-2 border-navy-light pl-5 space-y-4 text-sm">
+        <li><p class="font-semibold text-navy">มัธยมศึกษาตอนปลาย (2567 – ปัจจุบัน)</p><p class="text-slate-500">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p></li>
+        <li><p class="font-semibold text-navy">มัธยมศึกษาตอนต้น (2564 – 2566)</p><p class="text-slate-500">โรงเรียนเดิมของคุณ (แก้ไขชื่อโรงเรียน)</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Statement of Purpose ===== -->
+  <section class="bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4 py-14">
+      <h2 class="text-2xl font-bold text-navy text-center mb-6">Statement of Purpose</h2>
+      <div class="bg-white rounded-2xl shadow-md p-6 md:p-10 leading-loose text-slate-600 space-y-4">
+        <p>ดิฉันมีความสนใจด้านเทคโนโลยีมาตั้งแต่เด็ก เริ่มจากการหัดเขียนโปรแกรมง่ายๆ เพื่อแก้ปัญหาในชีวิตประจำวัน จนพัฒนามาเป็นโครงงานที่ใช้งานได้จริงในโรงเรียน ทำให้ดิฉันเห็นว่าวิศวกรรมคอมพิวเตอร์คือเครื่องมือสำคัญในการสร้างการเปลี่ยนแปลงให้สังคม</p>
+        <p>ตลอดช่วงมัธยมปลาย ดิฉันเรียนรู้ทั้งการทำงานเป็นทีม การบริหารเวลา และการแก้ปัญหาอย่างเป็นระบบ ผ่านการทำโครงงานวิทยาศาสตร์ ค่ายวิชาการ และกิจกรรมจิตอาสา ซึ่งหล่อหลอมให้ดิฉันพร้อมที่จะเรียนรู้ในระดับมหาวิทยาลัย</p>
+        <p>เป้าหมายของดิฉันคือการเป็นวิศวกรที่นำความรู้ไปพัฒนานวัตกรรมเพื่อคุณภาพชีวิตที่ดีขึ้นของคนในสังคม และหวังว่าจะได้รับโอกาสในการเรียนรู้ที่คณะนี้
+        <!-- แก้ไข Statement of Purpose นี้เป็นข้อความของคุณเอง --></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-2xl font-bold text-navy text-center mb-8">ทักษะความสามารถ</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-3">💻</div><h3 class="font-semibold text-navy">เขียนโปรแกรม</h3><p class="text-xs text-slate-500 mt-1">Python, HTML/CSS, JavaScript</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-3">🔬</div><h3 class="font-semibold text-navy">วิทยาศาสตร์</h3><p class="text-xs text-slate-500 mt-1">ทดลองและทำโครงงาน</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-3">🗣️</div><h3 class="font-semibold text-navy">ภาษาอังกฤษ</h3><p class="text-xs text-slate-500 mt-1">สื่อสารและนำเสนอ</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-3">🤝</div><h3 class="font-semibold text-navy">การทำงานเป็นทีม</h3><p class="text-xs text-slate-500 mt-1">ภาวะผู้นำและการประสานงาน</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-3">🎨</div><h3 class="font-semibold text-navy">ออกแบบกราฟิก</h3><p class="text-xs text-slate-500 mt-1">Canva, Figma</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-3">🎬</div><h3 class="font-semibold text-navy">ตัดต่อวิดีโอ</h3><p class="text-xs text-slate-500 mt-1">CapCut, Premiere</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-3">📊</div><h3 class="font-semibold text-navy">วิเคราะห์ข้อมูล</h3><p class="text-xs text-slate-500 mt-1">Excel, Google Sheets</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 text-center hover:shadow-lg transition">
+        <div class="text-4xl mb-3">⏱️</div><h3 class="font-semibold text-navy">บริหารเวลา</h3><p class="text-xs text-slate-500 mt-1">วางแผนและส่งงานตรงเวลา</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Study banner ===== -->
+  <section class="max-w-6xl mx-auto px-4 pb-16">
+    <!-- [IMG-06] เปลี่ยนเป็นรูปบรรยากาศการเรียนหรืออ่านหนังสือ: images/study.jpg -->
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80"
+         alt="นักเรียนกำลังเรียนร่วมกัน" class="w-full aspect-video md:aspect-[21/9] object-cover rounded-2xl shadow-lg">
+  </section>
+
+  <!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+  <footer class="bg-navy text-blue-100">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p>© 2026 รัมภา สุขรุ่งเรือง · Student Portfolio</p>
+      <div class="flex gap-5">
+        <a href="index.html" class="hover:text-white">หน้าแรก</a>
+        <a href="about.html" class="hover:text-white">ประวัติ</a>
+        <a href="projects.html" class="hover:text-white">ผลงาน</a>
+        <a href="activities.html" class="hover:text-white">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-white">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      const m = document.getElementById('mobileMenu');
+      m.classList.toggle('hidden'); m.classList.toggle('flex');
+    });
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#e2e8f0"/><text x="50%" y="50%" fill="#64748b" font-size="32" text-anchor="middle" font-family="sans-serif">รูปภาพตัวอย่าง</text></svg>');
+    document.querySelectorAll('img').forEach(img => {
+      const fix = () => { if (img.src !== FALLBACK) img.src = FALLBACK; };
+      img.addEventListener('error', fix, { once: true });
+      if (img.complete && img.naturalWidth === 0) fix();
+    });
+  </script>
+</body>
+</html>
